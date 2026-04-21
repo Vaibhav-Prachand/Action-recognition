@@ -1,0 +1,105 @@
+{
+  "processed_at": "2026-04-19T23:15:00",
+  "sign_names": [
+    "hello",
+    "Lets Rock",
+    "thanks"
+  ],
+  "label_map": {
+    "hello": 0,
+    "Lets Rock": 1,
+    "thanks": 2
+  },
+  "train_counts_per_sign": {
+    "hello": 216,
+    "Lets Rock": 216,
+    "thanks": 216
+  },
+  "test_counts_per_sign": {
+    "hello": 6,
+    "Lets Rock": 6,
+    "thanks": 6
+  },
+  "sequence_length": 30,
+  "feature_dim": 258,
+  "keypoint_layout": {
+    "pose": [
+      0,
+      131
+    ],
+    "left_hand": [
+      132,
+      194
+    ],
+    "right_hand": [
+      195,
+      257
+    ],
+    "pose_visibility_indices": [
+      3,
+      7,
+      11,
+      15,
+      19,
+      23,
+      27,
+      31,
+      35,
+      39,
+      43,
+      47,
+      51,
+      55,
+      59,
+      63,
+      67,
+      71,
+      75,
+      79,
+      83,
+      87,
+      91,
+      95,
+      99,
+      103,
+      107,
+      111,
+      115,
+      119,
+      123,
+      127,
+      131
+    ]
+  },
+  "preprocessing_steps_in_order": [
+    "detect_missing_blocks",
+    "interpolate_missing_blocks",
+    "anchor_normalization_shoulder_midpoint_width",
+    "clip_non_visibility_to_minus5_plus5",
+    "temporal_smoothing_window3",
+    "cast_float32"
+  ],
+  "augmentation_types": [
+    "original",
+    "gaussian_noise",
+    "horizontal_flip",
+    "time_warp_slow",
+    "time_warp_fast",
+    "temporal_shift",
+    "spatial_scale",
+    "hand_jitter",
+    "flip_plus_noise"
+  ],
+  "raw_audit": {
+    "sign_count": 3,
+    "raw_shape_set": [
+      [
+        1662
+      ]
+    ],
+    "global_warnings": [
+      "Sign 'hello' left hand missing in >50% frames across most sequences",
+      "Sign 'Lets Rock' left hand missing in >50% frames across most sequences"
+    ]
+  }
+}
